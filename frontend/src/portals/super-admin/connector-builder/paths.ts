@@ -43,7 +43,7 @@ export function parseSuperAdminRoute(pathname: string): SuperAdminRouteState {
     'dashboard', 'tenants', 'tenant-create', 'tenant-detail', 'licenses', 'license-create', 'connector-library',
     'connector-config', 'execution-detail',
     'unified-apis', 'workflow-templates', 'mapping-templates', 'modules', 'executions',
-    'monitoring', 'api-explorer', 'users', 'audit-logs', 'settings',
+    'monitoring', 'api-explorer', 'documentation', 'users', 'audit-logs', 'settings',
   ]
   if (known.includes(tail as SuperAdminView)) {
     return { view: tail as SuperAdminView, connectorVersionId: null }

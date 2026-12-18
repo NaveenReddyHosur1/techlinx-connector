@@ -1,6 +1,6 @@
 import type { LucideIcon } from 'lucide-react'
 import {
-  Activity, Boxes, Braces, Building2, ClipboardList, FileKey, LayoutDashboard,
+  Activity, BookOpen, Boxes, Braces, Building2, ClipboardList, FileKey, LayoutDashboard,
   Library, Map, Monitor, Plug2, Settings, Terminal, Users, Workflow,
 } from 'lucide-react'
 import type { SuperAdminView } from './types'
@@ -20,6 +20,7 @@ export const SUPER_ADMIN_NAV: NavItem[] = [
   { id: 'executions', label: 'Executions & logs', group: 'PLATFORM', icon: Activity },
   { id: 'monitoring', label: 'Platform monitoring', group: 'PLATFORM', icon: Monitor },
   { id: 'api-explorer', label: 'API explorer', group: 'DEVELOPERS', icon: Terminal },
+  { id: 'documentation', label: 'Documentation', group: 'DEVELOPERS', icon: BookOpen },
   { id: 'users', label: 'Users & roles', group: 'ADMINISTRATION', icon: Users },
   { id: 'audit-logs', label: 'Audit logs', group: 'ADMINISTRATION', icon: ClipboardList },
   { id: 'settings', label: 'Settings', group: 'ADMINISTRATION', icon: Settings },

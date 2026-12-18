@@ -7,6 +7,7 @@ import type { SuperAdminView, Tenant, TenantPublishTarget } from './types'
 import { mapTenantRecord } from './tenants/mapTenant'
 import { tenantsApi } from './tenants/api'
 import DashboardPage from './pages/DashboardPage'
+import DocumentationPage from './pages/DocumentationPage'
 import { TenantCreatePage, TenantDetailPage, TenantsPage } from './pages/TenantManagement'
 import {
   ApiExplorerPage, AuditLogsPage, ConnectorConfigPage, ConnectorLibraryPage,
@@ -300,6 +301,8 @@ export default function SuperAdminApp({ onSignOut }: { onSignOut: () => void }) 
         return <MonitoringPage />
       case 'api-explorer':
         return <ApiExplorerPage />
+      case 'documentation':
+        return <DocumentationPage />
       case 'users':
         return <UsersPage />
       case 'audit-logs':

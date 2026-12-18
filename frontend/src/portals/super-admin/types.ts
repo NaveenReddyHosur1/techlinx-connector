@@ -18,6 +18,7 @@ export type SuperAdminView =
   | 'execution-detail'
   | 'monitoring'
   | 'api-explorer'
+  | 'documentation'
   | 'users'
   | 'audit-logs'
   | 'settings'

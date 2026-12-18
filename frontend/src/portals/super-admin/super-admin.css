@@ -1678,3 +1678,69 @@
   margin: 0;
   color: #1a2942;
 }
+
+/* Documentation — matches tenant list / data-directory UI */
+.sa-docs-page .sa-docs-metrics {
+  margin-bottom: 18px;
+}
+.sa-docs-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sa-docs-filter input {
+  flex: 1;
+  min-width: 0;
+}
+.sa-docs-result-count {
+  flex-shrink: 0;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.sa-docs-chips {
+  margin-bottom: 16px;
+}
+.sa-docs-chips .sa-chip {
+  border: 0;
+  cursor: pointer;
+  font-family: Poppins, system-ui, sans-serif;
+  font-weight: 600;
+}
+.sa-docs-url-cell {
+  font-size: 11px;
+  color: #5e6f86;
+  word-break: break-word;
+}
+.sa-docs-block {
+  margin-bottom: 14px;
+}
+.sa-docs-block-head {
+  align-items: flex-start;
+}
+.sa-docs-block-head .sa-eyebrow {
+  margin-bottom: 4px;
+}
+.sa-docs-block-head h3 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #14243c;
+}
+.sa-docs-dev-url {
+  color: #2864ce;
+  font-size: 10px;
+}
+.sa-docs-table .sa-docs-col-file { width: 16%; }
+.sa-docs-table .sa-docs-col-path { width: 38%; }
+.sa-docs-table .sa-docs-col-type { width: 11%; }
+.sa-docs-table .sa-docs-col-note { width: 35%; }
+.sa-docs-file-cell .sa-tenant-ats-name {
+  color: #1a4fb8;
+  font-weight: 600;
+  font-size: 12px;
+}
+.sa-docs-path-cell {
+  font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  font-size: 11px;
+  color: #3f4f67;
+}
