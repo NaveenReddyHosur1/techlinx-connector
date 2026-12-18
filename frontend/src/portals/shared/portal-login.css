@@ -1,0 +1,369 @@
+/* ==========================================================================
+   Portal login — Super Admin, Tenant (customer), Connector (developer)
+   ========================================================================== */
+
+.sa-shell {
+  display: grid;
+  grid-template-columns: minmax(320px, 60%) 1fr;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.sa-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 56px 52px 36px;
+  color: #fff;
+  background: linear-gradient(160deg, #1d5fd6 0%, #1a4fb8 48%, #163f96 100%);
+}
+
+.sa-hero.sa-theme-tenant {
+  background: linear-gradient(160deg, #0f6e8c 0%, #0d5a73 48%, #0a4659 100%);
+}
+
+.sa-hero.sa-theme-connector {
+  background: linear-gradient(160deg, #4c2d9e 0%, #3a2280 48%, #2a1866 100%);
+}
+
+.sa-rings {
+  position: absolute;
+  inset: auto -18% -28% auto;
+  width: min(92vw, 620px);
+  height: min(92vw, 620px);
+  pointer-events: none;
+}
+
+.sa-rings i {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+}
+
+.sa-rings i:nth-child(2) {
+  inset: 9%;
+}
+
+.sa-rings i:nth-child(3) {
+  inset: 18%;
+}
+
+.sa-spark {
+  position: relative;
+  margin-bottom: 28px;
+  color: #d6e6ff;
+}
+
+.sa-theme-tenant .sa-spark {
+  color: #c8eef5;
+}
+
+.sa-theme-connector .sa-spark {
+  color: #e4d9ff;
+}
+
+.sa-hero-copy {
+  position: relative;
+  max-width: 420px;
+  margin-top: auto;
+}
+
+.sa-hero-copy h1 {
+  margin: 0 0 18px;
+  font: 400 46px/1.12 Manrope, sans-serif;
+  letter-spacing: -1.4px;
+}
+
+.sa-hero-copy p {
+  margin: 0;
+  max-width: 360px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #d7e6ff;
+}
+
+.sa-theme-tenant .sa-hero-copy p {
+  color: #c5e8f0;
+}
+
+.sa-theme-connector .sa-hero-copy p {
+  color: #ddd0ff;
+}
+
+.sa-hero > small {
+  position: relative;
+  margin-top: auto;
+  padding-top: 48px;
+  font-size: 12px;
+  color: #c5d8f5;
+}
+
+.sa-theme-tenant .sa-hero > small {
+  color: #b8dde6;
+}
+
+.sa-theme-connector .sa-hero > small {
+  color: #cfc0f5;
+}
+
+.sa-panel {
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  padding: 48px 56px;
+}
+
+.sa-form {
+  width: 100%;
+  max-width: 420px;
+}
+
+.sa-logo {
+  margin-bottom: 28px;
+  font: 800 22px Manrope, sans-serif;
+  letter-spacing: -0.8px;
+  color: #10203a;
+}
+
+.sa-logo span {
+  color: #2d65d8;
+}
+
+.sa-portal-tag {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  color: #2d65d8;
+  background: #edf3ff;
+}
+
+.sa-theme-tenant .sa-portal-tag {
+  color: #0d5a73;
+  background: #e4f4f8;
+}
+
+.sa-theme-connector .sa-portal-tag {
+  color: #4c2d9e;
+  background: #f0ebff;
+}
+
+.sa-form h2 {
+  margin: 0 0 12px;
+  font: 400 34px/1.15 Manrope, sans-serif;
+  letter-spacing: -1px;
+  color: #10203a;
+}
+
+.sa-lead {
+  margin: 0 0 34px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #6b7a90;
+}
+
+.sa-lead b {
+  color: #10203a;
+}
+
+.sa-field {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.sa-field input {
+  width: 100%;
+  padding: 12px 36px 12px 0;
+  border: 0;
+  border-bottom: 1px solid #dbe3ee;
+  outline: none;
+  font-size: 14px;
+  color: #10203a;
+  background: transparent;
+}
+
+.sa-field input::placeholder {
+  color: #9aa8bb;
+}
+
+.sa-field input:focus {
+  border-bottom-color: #2d65d8;
+}
+
+.sa-theme-tenant .sa-field input:focus {
+  border-bottom-color: #0d5a73;
+}
+
+.sa-theme-connector .sa-field input:focus {
+  border-bottom-color: #4c2d9e;
+}
+
+.sa-password {
+  position: relative;
+}
+
+.sa-eye {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  padding: 4px;
+  border: 0;
+  color: #8b99ad;
+  background: none;
+  transform: translateY(-50%);
+}
+
+.sa-error {
+  margin: -4px 0 16px;
+  font-size: 12px;
+  color: #c4453c;
+}
+
+.sa-demo-hint {
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8b99ad;
+}
+
+.sa-demo-hint b {
+  font-weight: 700;
+  color: #2d65d8;
+}
+
+.sa-theme-tenant .sa-demo-hint b {
+  color: #0d5a73;
+}
+
+.sa-theme-connector .sa-demo-hint b {
+  color: #4c2d9e;
+}
+
+.sa-submit {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  background: #10203a;
+  box-shadow: 0 8px 18px #10203a26;
+}
+
+.sa-submit:hover {
+  background: #1a3358;
+}
+
+.sa-theme-connector .sa-submit {
+  background: #3a2280;
+}
+
+.sa-theme-connector .sa-submit:hover {
+  background: #4c2d9e;
+}
+
+.sa-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 22px;
+  border: 0;
+  font-size: 13px;
+  color: #8b99ad;
+  background: none;
+}
+
+/* Post-login placeholder (connector console — next phase) */
+.portal-next-shell {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  font-family: Manrope, 'DM Sans', system-ui, sans-serif;
+  background: #f5f7fb;
+}
+
+.portal-next-card {
+  width: min(520px, 100%);
+  padding: 32px 28px;
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  text-align: center;
+  background: #fff;
+  box-shadow: 0 8px 28px #1c355012;
+}
+
+.portal-next-card .sa-portal-tag {
+  margin-bottom: 16px;
+}
+
+.portal-next-card h1 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: -0.5px;
+  color: #10203a;
+}
+
+.portal-next-card p {
+  margin: 0 0 22px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #6b7a90;
+}
+
+.portal-next-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.portal-next-actions button {
+  padding: 10px 18px;
+  border: 1px solid #dce4ef;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #41516a;
+  background: #fff;
+}
+
+.portal-next-actions button.primary {
+  border-color: #4c2d9e;
+  color: #fff;
+  background: #4c2d9e;
+}
+
+@media (max-width: 760px) {
+  .sa-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sa-hero {
+    min-height: 280px;
+    padding: 36px 28px 24px;
+  }
+
+  .sa-hero-copy h1 {
+    font-size: 34px;
+  }
+
+  .sa-panel {
+    padding: 36px 28px 40px;
+  }
+
+  .sa-form {
+    max-width: none;
+  }
+}
